@@ -1,4 +1,15 @@
+
+
+
 # Bird Monitoring Station (Raspberry Pi + 1× BMP280 + Camera)
+
+# Team members
+
+Belal Salem\
+Yashodha Rajagalgoda\
+MD Ahsanul Habib Rahat\
+Johnathan Tatipaka\
+Prince 
 
 ## 1. Wiring (1× BMP280 over I2C)
 
